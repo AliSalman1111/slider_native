@@ -16,6 +16,7 @@ for(var i=0;i<allImg.length;i++){
 }
 
 
+
 function slide(step){
 
      currentIndex =currentIndex+step
